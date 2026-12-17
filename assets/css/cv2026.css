@@ -1,0 +1,14 @@
+.cv-list .cv-row{display:flex;gap:1rem;padding:.7rem 0;border-top:1px solid rgba(210,215,217,.75);align-items:baseline}
+.cv-yr{flex:none;width:5.5em;font-size:.85em;color:#7f888f}
+.cv-main{flex:1}.cv-meta{font-size:.85em;color:#7f888f;margin:0}
+.cv-btn{display:inline-block;font-size:.75em;padding:.15em .7em;border:1px solid rgba(210,215,217,.95);border-radius:4px;margin:0 .3em .3em 0;text-decoration:none;border-bottom:1px solid rgba(210,215,217,.95)}
+.cv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem;margin-bottom:2rem}
+.cv-card{border:1px solid rgba(210,215,217,.75);border-radius:6px;padding:.9rem}
+.cv-card img{width:100%;aspect-ratio:16/9;object-fit:contain;margin-bottom:.6rem;display:block}
+.cv-ph{width:100%;aspect-ratio:16/9;background:#f3f6fa;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#7f888f;font-size:.85em;margin-bottom:.6rem}
+.cv-card h3{font-size:1.05em;margin:0 0 .2rem}.cv-card details{margin:.5rem 0;font-size:.85em}
+.cv-filters{margin:0 0 .8rem}.cv-chip{font-size:.75em;padding:.2em .9em;margin:0 .4em .4em 0;border:1px solid rgba(210,215,217,.95);border-radius:999px;background:none;box-shadow:none;height:auto;line-height:1.6;color:inherit;text-transform:none;letter-spacing:0}
+.cv-chip.on{background:#f56a6b;color:#fff;border-color:#f56a6b}
+.cv-d{border-top:1px solid rgba(210,215,217,.75);padding:.5rem 0}.cv-d summary{cursor:pointer;display:flex;gap:1rem;align-items:baseline}
+.cv-t{flex:1;font-weight:600}.cv-tag{font-size:.75em;background:#f3f6fa;color:#7f888f;padding:.1em .7em;border-radius:4px}
+.cv-body{padding:.4rem 0 .4rem 6.5em;font-size:.9em}
